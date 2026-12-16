@@ -1,0 +1,9 @@
+{
+  "name": "altamar-sellos",
+  "private": true,
+  "type": "module",
+  "description": "Bitácora Altamar: tarjeta de sellos para Tatuajes Altamar",
+  "scripts": {
+    "test": "node --test"
+  }
+}
